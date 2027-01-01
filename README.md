@@ -1,7 +1,5 @@
 # Ahzam Afaq 
 
-# Paris, France
-
 M2 Data Science, École Polytechnique | M1 Artificial Intelligence, Université Paris Saclay | Charpak Scholar
 
 Building at the intersection of NLP, computer vision, and responsible AI. Aiming for a PhD in AI with a focus on responsible and human-centric machine learning systems.
